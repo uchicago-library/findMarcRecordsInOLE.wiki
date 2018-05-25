@@ -7,6 +7,7 @@
 1. [marc2iiif](https://github.com/uchicago-library/marc2iiif)
 1. [marcExtraction](https://github.com/uchicago-library/extract_marc_from_vufind)
 1. [pyiiif](https://github.com/uchicago-library/pyiiif)
+1. [marc_field_lookup](https://github.com/uchicago-library/marc_field_lookup)
 
 ## Necessary Background Knowledge to get started
 
